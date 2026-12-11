@@ -2,8 +2,6 @@
 
 A pixel-art trap platformer in a single HTML file. Ten levels, each with its own traps, enemies and mood, ending in a boss fight. Nothing here is fair, and that's the point.
 
-![Title screen](docs/screenshot.png)
-
 ## Play
 
 Open `index.html` in any modern browser. There's no install, no server and no extra files. All the music and sound effects are generated live in the browser.
