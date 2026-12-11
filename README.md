@@ -4,7 +4,7 @@ A pixel-art trap platformer in a single HTML file. Ten levels, each with its own
 
 ## Play
 
-Open `level-devil.html` in any modern browser. There's no install, no server and no extra files. All the music and sound effects are generated live in the browser.
+Open `index.html` in any modern browser. There's no install, no server and no extra files. All the music and sound effects are generated live in the browser.
 
 ## Controls
 
